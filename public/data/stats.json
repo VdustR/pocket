@@ -1,6 +1,6 @@
 {
   "totalRepos": 1711,
-  "totalStars": 30931172,
+  "totalStars": 30938017,
   "languageDistribution": {
     "TypeScript": 633,
     "JavaScript": 357,
@@ -67,10 +67,10 @@
       "fullName": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "homepage": "https://orca.dev",
-      "stars": 229082,
-      "forks": 15006,
-      "watchers": 229082,
-      "openIssues": 15287,
+      "stars": 229714,
+      "forks": 15047,
+      "watchers": 229714,
+      "openIssues": 15433,
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -95,8 +95,8 @@
         "yc-backed"
       ],
       "createdAt": "2026-03-17T03:28:57Z",
-      "updatedAt": "2027-01-01T12:18:04Z",
-      "pushedAt": "2027-01-01T12:18:08Z",
+      "updatedAt": "2027-01-01T20:39:51Z",
+      "pushedAt": "2027-01-01T20:42:07Z",
       "starredAt": "2026-12-20T05:59:23Z",
       "score": 0.9950684931506848
     },
@@ -104,12 +104,12 @@
       "owner": "tt-a1i",
       "name": "archify",
       "fullName": "tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
       "homepage": "https://archify.si",
-      "stars": 116514,
-      "forks": 8002,
-      "watchers": 116514,
-      "openIssues": 351,
+      "stars": 116737,
+      "forks": 8011,
+      "watchers": 116737,
+      "openIssues": 362,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -120,24 +120,24 @@
         "code-analysis",
         "codex",
         "coding-agents",
+        "cursor",
         "deepseek-harness",
         "developer-tools",
         "diagrams",
         "diagrams-as-code",
-        "dsh-plugin",
+        "excalidraw",
         "flowchart",
-        "llm",
+        "mcp-server",
         "mermaid",
         "opencode",
         "software-architecture",
-        "system-design",
-        "visualization"
+        "system-design"
       ],
       "createdAt": "2026-04-15T05:27:37Z",
-      "updatedAt": "2027-01-01T12:16:42Z",
-      "pushedAt": "2027-01-01T11:46:02Z",
+      "updatedAt": "2027-01-01T20:41:39Z",
+      "pushedAt": "2027-01-01T20:36:15Z",
       "starredAt": "2026-11-23T16:55:56Z",
-      "score": 0.9843835616438356
+      "score": 0.983972602739726
     },
     {
       "owner": "emilkowalski",
@@ -145,10 +145,10 @@
       "fullName": "emilkowalski/skills",
       "description": "Skills for Designers and Engineers.",
       "homepage": "https://aiforui.dev/skills",
-      "stars": 69803,
-      "forks": 4274,
-      "watchers": 69803,
-      "openIssues": 14,
+      "stars": 69918,
+      "forks": 4283,
+      "watchers": 69918,
+      "openIssues": 5,
       "language": "Markdown",
       "topics": [
         "agent-skills",
@@ -159,10 +159,10 @@
         "design-engineering"
       ],
       "createdAt": "2026-03-16T13:52:31Z",
-      "updatedAt": "2027-01-01T12:13:15Z",
-      "pushedAt": "2027-01-01T11:55:44Z",
+      "updatedAt": "2027-01-01T20:40:52Z",
+      "pushedAt": "2027-01-01T19:28:50Z",
       "starredAt": "2026-11-27T03:45:16Z",
-      "score": 0.9731268631438439
+      "score": 0.9731840550182771
     },
     {
       "owner": "twobirdsfly",
@@ -170,17 +170,17 @@
       "fullName": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "homepage": "",
-      "stars": 26496,
-      "forks": 2507,
-      "watchers": 26496,
-      "openIssues": 6,
+      "stars": 26533,
+      "forks": 2510,
+      "watchers": 26533,
+      "openIssues": 8,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-10-11T04:00:54Z",
-      "updatedAt": "2027-01-01T12:06:00Z",
+      "updatedAt": "2027-01-01T20:38:48Z",
       "pushedAt": "2027-01-01T08:32:14Z",
       "starredAt": "2026-12-21T01:46:22Z",
-      "score": 0.9493351885140429
+      "score": 0.949383670039001
     },
     {
       "owner": "videojs",
@@ -188,9 +188,9 @@
       "fullName": "videojs/video.js",
       "description": "Video.js v10 - open source media player framework for HTML and React.",
       "homepage": "https://videojs.org",
-      "stars": 40366,
+      "stars": 40367,
       "forks": 7512,
-      "watchers": 40366,
+      "watchers": 40367,
       "openIssues": 245,
       "language": "TypeScript",
       "topics": [
@@ -210,10 +210,10 @@
         "vue"
       ],
       "createdAt": "2010-05-14T18:45:10Z",
-      "updatedAt": "2027-01-01T07:11:51Z",
+      "updatedAt": "2027-01-01T14:24:28Z",
       "pushedAt": "2026-12-31T09:25:00Z",
       "starredAt": "2026-11-09T05:30:30Z",
-      "score": 0.9458793782463996
+      "score": 0.9458802389278526
     },
     {
       "owner": "deepseek-ai",
@@ -221,9 +221,9 @@
       "fullName": "deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "homepage": "https://deepseek.com/harness",
-      "stars": 303578,
-      "forks": 38268,
-      "watchers": 303578,
+      "stars": 303704,
+      "forks": 38292,
+      "watchers": 303704,
       "openIssues": 0,
       "language": "TypeScript",
       "topics": [
@@ -233,10 +233,10 @@
         "dsh-plugin"
       ],
       "createdAt": "2026-08-13T11:56:32Z",
-      "updatedAt": "2027-01-01T12:17:21Z",
+      "updatedAt": "2027-01-01T20:42:09Z",
       "pushedAt": "2027-01-01T09:58:27Z",
       "starredAt": "2026-08-13T14:29:36Z",
-      "score": 0.9424657534246574
+      "score": 0.9420547945205479
     },
     {
       "owner": "vercel-labs",
@@ -244,9 +244,9 @@
       "fullName": "vercel-labs/agent-desktop",
       "description": "Computer use CLI for AI agents",
       "homepage": "https://agent-browser.dev/desktop",
-      "stars": 29813,
-      "forks": 2243,
-      "watchers": 29813,
+      "stars": 29824,
+      "forks": 2246,
+      "watchers": 29824,
       "openIssues": 125,
       "language": "Rust",
       "topics": [
@@ -264,10 +264,10 @@
         "rust"
       ],
       "createdAt": "2026-02-19T18:00:49Z",
-      "updatedAt": "2027-01-01T12:13:12Z",
+      "updatedAt": "2027-01-01T19:10:35Z",
       "pushedAt": "2026-12-30T21:10:47Z",
       "starredAt": "2026-10-31T01:00:28Z",
-      "score": 0.9316522499073205
+      "score": 0.9316650663243766
     },
     {
       "owner": "yihui-dev",
@@ -275,9 +275,9 @@
       "fullName": "yihui-dev/awesome-opus5-5-videos",
       "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
       "homepage": "https://skillry.dev/ai-videos/opus-5-5",
-      "stars": 18335,
-      "forks": 1991,
-      "watchers": 18335,
+      "stars": 18344,
+      "forks": 1992,
+      "watchers": 18344,
       "openIssues": 17,
       "language": null,
       "topics": [
@@ -292,10 +292,10 @@
         "threejs"
       ],
       "createdAt": "2026-09-27T06:19:36Z",
-      "updatedAt": "2027-01-01T09:09:53Z",
+      "updatedAt": "2027-01-01T20:22:38Z",
       "pushedAt": "2026-12-28T06:50:44Z",
       "starredAt": "2026-12-13T17:11:18Z",
-      "score": 0.9303794365161344
+      "score": 0.9299855268763983
     },
     {
       "owner": "steipete",
@@ -303,10 +303,10 @@
       "fullName": "steipete/CodexBar",
       "description": "Show usage stats for OpenAI Codex and Claude Code, without having to login.",
       "homepage": "https://codex.bar",
-      "stars": 24005,
-      "forks": 2382,
-      "watchers": 24005,
-      "openIssues": 95,
+      "stars": 24013,
+      "forks": 2386,
+      "watchers": 24013,
+      "openIssues": 101,
       "language": "Swift",
       "topics": [
         "ai",
@@ -315,10 +315,10 @@
         "swift"
       ],
       "createdAt": "2025-11-16T17:00:44Z",
-      "updatedAt": "2027-01-01T10:11:32Z",
+      "updatedAt": "2027-01-01T19:33:04Z",
       "pushedAt": "2026-12-29T08:24:51Z",
       "starredAt": "2026-11-03T03:44:51Z",
-      "score": 0.9237132553738878
+      "score": 0.9237248317366946
     },
     {
       "owner": "Minireel",
@@ -326,10 +326,10 @@
       "fullName": "Minireel/HGhub",
       "description": "Plug-in media player",
       "homepage": "https://minireel.github.io/HGhub/",
-      "stars": 15627,
-      "forks": 10083,
-      "watchers": 15627,
-      "openIssues": 28,
+      "stars": 15639,
+      "forks": 10087,
+      "watchers": 15639,
+      "openIssues": 29,
       "language": "Rust",
       "topics": [
         "android",
@@ -340,10 +340,10 @@
         "windows"
       ],
       "createdAt": "2026-11-03T14:04:27Z",
-      "updatedAt": "2027-01-01T11:58:29Z",
-      "pushedAt": "2027-01-01T10:39:05Z",
+      "updatedAt": "2027-01-01T19:24:41Z",
+      "pushedAt": "2027-01-01T15:15:42Z",
       "starredAt": "2026-11-08T16:33:22Z",
-      "score": 0.9137314502864115
+      "score": 0.9133471590759885
     }
   ],
   "recentlyStarred": [
@@ -353,9 +353,9 @@
       "fullName": "lxgw/LxgwMarkerGothic",
       "description": "An open-source CJK font derived from Tanugo",
       "homepage": "",
-      "stars": 611,
+      "stars": 612,
       "forks": 8,
-      "watchers": 611,
+      "watchers": 612,
       "openIssues": 2,
       "language": "Python",
       "topics": [
@@ -365,10 +365,10 @@
         "typeface"
       ],
       "createdAt": "2021-01-23T14:45:11Z",
-      "updatedAt": "2027-01-01T09:44:08Z",
+      "updatedAt": "2027-01-01T15:05:28Z",
       "pushedAt": "2026-12-29T09:32:41Z",
       "starredAt": "2026-12-31T12:43:33Z",
-      "score": 0.8204743603469873
+      "score": 0.820120125632706
     },
     {
       "owner": "NightFurySL2001",
@@ -389,7 +389,7 @@
       "updatedAt": "2026-12-31T12:39:27Z",
       "pushedAt": "2025-06-18T15:08:57Z",
       "starredAt": "2026-12-31T12:39:26Z",
-      "score": 0.45929808605539957
+      "score": 0.45888712715129
     },
     {
       "owner": "kevinzhow",
@@ -397,17 +397,17 @@
       "fullName": "kevinzhow/mili-tts",
       "description": "A tiny Chinese neural speech synthesizer: text to 24 kHz audio in pure Rust & GGUF",
       "homepage": "https://kevinzhow.github.io/mili-tts/",
-      "stars": 739,
-      "forks": 46,
-      "watchers": 739,
-      "openIssues": 3,
+      "stars": 758,
+      "forks": 49,
+      "watchers": 758,
+      "openIssues": 4,
       "language": "Rust",
       "topics": [],
       "createdAt": "2026-12-28T07:32:55Z",
-      "updatedAt": "2027-01-01T12:14:17Z",
-      "pushedAt": "2027-01-01T09:27:26Z",
+      "updatedAt": "2027-01-01T20:02:12Z",
+      "pushedAt": "2027-01-01T15:21:01Z",
       "starredAt": "2026-12-29T12:12:27Z",
-      "score": 0.8283056608661493
+      "score": 0.8291864653593096
     },
     {
       "owner": "fournarin",
@@ -415,10 +415,10 @@
       "fullName": "fournarin/claymation",
       "description": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
       "homepage": "https://fournarin.github.io/claymation/",
-      "stars": 2220,
-      "forks": 157,
-      "watchers": 2220,
-      "openIssues": 5,
+      "stars": 2281,
+      "forks": 170,
+      "watchers": 2281,
+      "openIssues": 40,
       "language": "JavaScript",
       "topics": [
         "agent-skills",
@@ -433,10 +433,10 @@
         "webgl"
       ],
       "createdAt": "2026-12-11T07:48:09Z",
-      "updatedAt": "2027-01-01T12:10:05Z",
-      "pushedAt": "2027-01-01T12:04:43Z",
+      "updatedAt": "2027-01-01T20:09:00Z",
+      "pushedAt": "2027-01-01T18:17:58Z",
       "starredAt": "2026-12-29T10:53:22Z",
-      "score": 0.8664910079715491
+      "score": 0.8674323744942468
     },
     {
       "owner": "saieno",
@@ -444,17 +444,17 @@
       "fullName": "saieno/FF6-HD2D",
       "description": "Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM.",
       "homepage": "",
-      "stars": 752,
-      "forks": 50,
-      "watchers": 752,
-      "openIssues": 14,
+      "stars": 757,
+      "forks": 51,
+      "watchers": 757,
+      "openIssues": 13,
       "language": null,
       "topics": [],
       "createdAt": "2026-12-26T19:43:08Z",
-      "updatedAt": "2027-01-01T11:10:10Z",
+      "updatedAt": "2027-01-01T17:56:10Z",
       "pushedAt": "2026-12-27T05:57:34Z",
       "starredAt": "2026-12-27T12:46:55Z",
-      "score": 0.8243901734385217
+      "score": 0.8242091528889204
     },
     {
       "owner": "vercel-labs",
@@ -462,17 +462,17 @@
       "fullName": "vercel-labs/zerolang",
       "description": "The toolchain for agent-written machine code",
       "homepage": "https://zerolang.ai",
-      "stars": 6156,
+      "stars": 6166,
       "forks": 388,
-      "watchers": 6156,
-      "openIssues": 55,
+      "watchers": 6166,
+      "openIssues": 34,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-05-15T16:55:16Z",
-      "updatedAt": "2027-01-01T11:40:12Z",
-      "pushedAt": "2027-01-01T12:13:56Z",
+      "updatedAt": "2027-01-01T20:12:02Z",
+      "pushedAt": "2027-01-01T20:41:53Z",
       "starredAt": "2026-12-22T00:10:38Z",
-      "score": 0.8990399432462226
+      "score": 0.8990963268330083
     },
     {
       "owner": "facebookresearch",
@@ -480,17 +480,17 @@
       "fullName": "facebookresearch/DeFormer",
       "description": "Music Source Separation",
       "homepage": "",
-      "stars": 1236,
+      "stars": 1250,
       "forks": 110,
-      "watchers": 1236,
+      "watchers": 1250,
       "openIssues": 6,
       "language": "Python",
       "topics": [],
       "createdAt": "2026-12-15T16:28:11Z",
-      "updatedAt": "2027-01-01T11:10:09Z",
+      "updatedAt": "2027-01-01T20:32:52Z",
       "pushedAt": "2026-12-23T11:35:28Z",
       "starredAt": "2026-12-21T16:22:44Z",
-      "score": 0.8358827266552611
+      "score": 0.8358627765562956
     },
     {
       "owner": "twobirdsfly",
@@ -498,17 +498,17 @@
       "fullName": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "homepage": "",
-      "stars": 26496,
-      "forks": 2507,
-      "watchers": 26496,
-      "openIssues": 6,
+      "stars": 26533,
+      "forks": 2510,
+      "watchers": 26533,
+      "openIssues": 8,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-10-11T04:00:54Z",
-      "updatedAt": "2027-01-01T12:06:00Z",
+      "updatedAt": "2027-01-01T20:38:48Z",
       "pushedAt": "2027-01-01T08:32:14Z",
       "starredAt": "2026-12-21T01:46:22Z",
-      "score": 0.9493351885140429
+      "score": 0.949383670039001
     },
     {
       "owner": "stablyai",
@@ -516,10 +516,10 @@
       "fullName": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "homepage": "https://orca.dev",
-      "stars": 229082,
-      "forks": 15006,
-      "watchers": 229082,
-      "openIssues": 15287,
+      "stars": 229714,
+      "forks": 15047,
+      "watchers": 229714,
+      "openIssues": 15433,
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -544,8 +544,8 @@
         "yc-backed"
       ],
       "createdAt": "2026-03-17T03:28:57Z",
-      "updatedAt": "2027-01-01T12:18:04Z",
-      "pushedAt": "2027-01-01T12:18:08Z",
+      "updatedAt": "2027-01-01T20:39:51Z",
+      "pushedAt": "2027-01-01T20:42:07Z",
       "starredAt": "2026-12-20T05:59:23Z",
       "score": 0.9950684931506848
     },
@@ -555,10 +555,10 @@
       "fullName": "aidenybai/tla-ts",
       "description": "Formally verified TypeScript",
       "homepage": "https://tla-ts.com/",
-      "stars": 1662,
-      "forks": 56,
-      "watchers": 1662,
-      "openIssues": 377,
+      "stars": 1663,
+      "forks": 57,
+      "watchers": 1663,
+      "openIssues": 400,
       "language": "TLA",
       "topics": [
         "formal-verification",
@@ -566,10 +566,10 @@
         "typescript"
       ],
       "createdAt": "2026-10-26T08:07:52Z",
-      "updatedAt": "2027-01-01T08:34:33Z",
-      "pushedAt": "2027-01-01T12:14:56Z",
+      "updatedAt": "2027-01-01T19:13:34Z",
+      "pushedAt": "2027-01-01T20:27:08Z",
       "starredAt": "2026-12-18T19:26:51Z",
-      "score": 0.8523289141841368
+      "score": 0.8519388410988422
     }
   ]
 }
